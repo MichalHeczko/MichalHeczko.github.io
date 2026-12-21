@@ -1,9 +1,3 @@
-[index.md](https://github.com/user-attachments/files/36642343/index.md)
----
-title: Support – Foxbound
-permalink: /foxbound/support/
----
-
 [English](#english) · [Česky](#cesky)
 
 # Foxbound support
