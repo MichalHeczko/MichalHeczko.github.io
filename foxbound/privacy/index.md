@@ -1,9 +1,3 @@
-[index.md](https://github.com/user-attachments/files/36642321/index.md)
----
-title: Privacy Policy – Foxbound
-permalink: /foxbound/privacy/
----
-
 [English](#english) · [Česky](#cesky)
 
 # Privacy Policy – Foxbound
