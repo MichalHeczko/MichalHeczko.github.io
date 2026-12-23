@@ -2,7 +2,7 @@
 
 [Česky](#cs) · [English](#en)
 
-<a id="cs"></a>
+<section lang="cs" id="cs" markdown="1">
 
 ## Podpora hry BAGGAGE
 
@@ -44,9 +44,11 @@ Na stejném místě zvol **Vypnout synchronizaci**. Zastavíš tím nové odesí
 
 [Ochrana soukromí](../privacy/#cs)
 
+</section>
+
 ---
 
-<a id="en"></a>
+<section lang="en" id="en" markdown="1">
 
 ## BAGGAGE support
 
@@ -87,5 +89,7 @@ Choose **Turn Off Sync** in the same place to stop new submissions. Results alre
 **Keep the game installed.** Progress is stored on your device and Game Center can’t restore it. Tap the warning. If you see **Try Saving Again**, tap it before closing the game or you could lose recent changes. If the game reports an unsupported save version, update the app without deleting it.
 
 [Privacy policy](../privacy/#en)
+
+</section>
 
 [mail]: mailto:michal.heczko@gmail.com?subject=BAGGAGE

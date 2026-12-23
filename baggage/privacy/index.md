@@ -2,7 +2,7 @@
 
 [Česky](#cs) · [English](#en)
 
-<a id="cs"></a>
+<section lang="cs" id="cs" markdown="1">
 
 ## Zásady ochrany osobních údajů
 
@@ -42,9 +42,11 @@ Tyto stránky hostuje [GitHub Pages](https://docs.github.com/en/pages/getting-st
 
 Když mi napíšeš, dostanu tvou e-mailovou adresu, zprávu a případné přílohy. Používám je k odpovědi a řešení problému. Neposílej prosím uložené hry ani citlivé údaje. Pokud se chceš zeptat na zpracování údajů, získat přístup k údajům z podpory či TestFlightu nebo požádat o jejich smazání, napiš mi na [michal.heczko@gmail.com](mailto:michal.heczko@gmail.com).
 
+</section>
+
 ---
 
-<a id="en"></a>
+<section lang="en" id="en" markdown="1">
 
 ## Privacy policy
 
@@ -83,3 +85,5 @@ Apple's [TestFlight privacy notice](https://www.apple.com/legal/privacy/data/en/
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) hosts these pages. When you visit, GitHub logs and stores your IP address for security purposes under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 If you email me, I receive your email address, message and any attachments. I use them to reply and resolve your issue. Please avoid sending save files or sensitive information. For questions about how I handle your data or to request access to or deletion of support or TestFlight data, email [michal.heczko@gmail.com](mailto:michal.heczko@gmail.com).
+
+</section>
