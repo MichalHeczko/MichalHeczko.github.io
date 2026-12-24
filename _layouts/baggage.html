@@ -67,6 +67,7 @@
     }
     main > p {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: .5rem;
       margin: 0;
@@ -76,14 +77,18 @@
       font-weight: 750;
     }
     @media screen {
-      /* Keep the ticket title in view when returning to the first language. */
-      #cs { scroll-margin-top: 22rem }
-      section a { scroll-margin-top: 2rem }
+      main { container-type: inline-size }
+      /* Show the masthead on return when it fits above the Czech heading. */
+      #cs { scroll-margin-top: min(22rem, 42vh) }
+      #en { scroll-margin-top: var(--bar-offset, 0px) }
+      section a { scroll-margin-top: calc(2rem + var(--bar-offset, 0px)) }
     }
-    @media screen and (min-height: 30rem) and (min-width: 19rem) {
-      /* Tuck the perforation under the language bar, leaving the heading clear. */
-      :root { scroll-padding-top: max(3rem, 44px + .45rem) }
-      main > p { position: sticky; top: 0; z-index: 1 }
+    @media screen and (min-height: 30rem) {
+      /* Container queries follow the page's actual text size as it changes. */
+      @container (min-width: 18rem) {
+        section { --bar-offset: max(3rem, 44px + .45rem) }
+        main > p { position: sticky; top: 0; z-index: 1 }
+      }
     }
     main > p::after {
       content: "";
@@ -96,6 +101,7 @@
     main > p a {
       display: grid;
       place-items: center;
+      white-space: nowrap;
       min-height: 44px;
       padding: .4rem clamp(.65rem, 2vw, 1.1rem);
       border-radius: 2rem;
@@ -145,9 +151,22 @@
     }
     hr::before { left: 0; border-radius: 0 1rem 1rem 0 }
     hr::after { right: 0; border-radius: 1rem 0 0 1rem }
-    @media (max-width: 25rem) {
-      main > p { flex-wrap: wrap; justify-content: center }
+    @container (max-width: 23.5rem) {
+      main > p { justify-content: center }
       main > p::after { display: none }
+    }
+    @container (width < 16rem) {
+      h1 { padding-left: var(--edge); text-align: center }
+      h1::before, h1::after { display: none }
+      /* Stack the buttons and collapse the inline separator between them. */
+      main > p { flex-direction: column; font-size: 0; gap: .25rem }
+      main > p a { font-size: 1rem; width: 100% }
+      /* Align the return link with both buttons, their spacing and the border. */
+      #cs { scroll-margin-top: min(42vh, 2 * max(44px, 2.45rem) + 1.9rem + 2px) }
+    }
+    @container (width < 13rem) {
+      section { padding-inline: .5rem }
+      h2 { font-size: clamp(1.35rem, 15cqi, 1.7rem) }
     }
     @media print {
       :root, main, h1 { background: white; color: black; box-shadow: none }
