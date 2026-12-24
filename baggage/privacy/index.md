@@ -18,7 +18,7 @@ Vývojář a kontakt pro soukromí – Michal Heczko · [michal.heczko@gmail.com
 
 ### Co zůstává v zařízení?
 
-Pro pokračování ve hře a přehled výsledků ukládá BAGGAGE rozehrané partie, historii tahů, skóre, razítka, denní výzvy a nastavení zvuku a haptiky. Uchovává i místní kopie pro obnovu. Uloženou hru mi neposílá a nemá vlastní cloudovou synchronizaci.
+Pro pokračování ve hře a přehled výsledků ukládá BAGGAGE rozehrané partie, historii tahů, skóre, razítka, denní výzvy a nastavení zvuku a haptiky. Pokud si vybereš cíl cesty za pohlednicí, hra uloží i jeho kód. Uchovává i místní kopie pro obnovu. Uloženou hru mi neposílá a nemá vlastní cloudovou synchronizaci.
 
 Místní data zůstávají v zařízení do nahrazení nebo smazání aplikace. Smazáním aplikace odstraníš i její místní kopie pro obnovu. Data mohou zůstat v dřívějších zálohách zařízení. [Zálohy na iCloudu můžeš spravovat samostatně.](https://support.apple.com/en-us/108770)
 
@@ -62,7 +62,7 @@ Developer and privacy contact – Michal Heczko · [michal.heczko@gmail.com](mai
 
 ### What stays on your device?
 
-BAGGAGE saves games in progress, move history, scores, stamps, daily challenges, and sound and haptic settings so you can resume play and review your results. It also keeps local recovery copies. The game does not send me your save file or run its own cloud sync service.
+BAGGAGE saves games in progress, move history, scores, stamps, daily challenges, and sound and haptic settings so you can resume play and review your results. If you choose a postcard destination, the game saves its code. It also keeps local recovery copies. The game does not send me your save file or run its own cloud sync service.
 
 Local data stays on your device until replaced or until you delete the app. Deleting the app also removes its local recovery copies. Data may remain in earlier device backups. [You can manage iCloud backups separately.](https://support.apple.com/en-us/108770)
 

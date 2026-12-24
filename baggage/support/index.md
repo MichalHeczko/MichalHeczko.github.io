@@ -28,6 +28,12 @@ Na úvodu zvol **Pokračovat**. Přes **Letiště a směny** vyber jiné město.
 
 **Volná hra** má vlastní uložený pás. Hraješ na skóre bez termínů odletu, dokud na pásu není 30 nebo více kufrů.
 
+### Jak získám chybějící pohlednici?
+
+Po první výhře v kariéře otevři na úvodu **Letiště a směny › Pohlednice › Chybějící**. Vyber město. Pokud vidíš vyhledávací pole, můžeš zadat název nebo kód. Cíl cesty nastavíš žlutým tlačítkem na letence (**Začít směnu**, **Pokračovat** nebo **Výsledek směny**). Po výhře se řiď městem a směnou na prvním žlutém tlačítku.
+
+Když hru zavřeš uprostřed směny, po návratu zvol na úvodu **Pokračovat**. Ve starších verzích může být potřeba vybrat cíl znovu. Volbou směny mimo trasu můžeš sledování cíle ukončit. Pokud chceš cíl zrušit a ponechat si rozehranou směnu, otevři **Chybějící** a na první letence zvol **Zrušit cíl cesty**.
+
 ### Kde změním zvuk a haptiku?
 
 Zvuk přepneš reproduktorem nad pásem. Klepnutím na tři čárky otevřeš nabídku s volbou **Haptika**.
@@ -73,6 +79,12 @@ Tap a bag to send off the whole group of adjacent bags with the same letter. A s
 Tap **Continue** on the home screen. Open **Airports and Shifts** to choose another city. Each airport keeps its own shift. A locked airport’s card tells you how to unlock it.
 
 **Free Play** saves your belt separately. Play for a high score without departure deadlines until there are 30 or more bags on the belt.
+
+### How do I get a missing postcard?
+
+After your first career win, open **Airports and Shifts › Postcards › Missing** on the home screen. Choose a city. If a search field appears, you can enter a name or code. Tap the yellow button on the ticket (**Start Shift**, **Continue** or **Shift Results**) to set your destination. After a win, follow the city and shift shown on the first yellow button.
+
+If you close the game mid-shift, tap **Continue** on the home screen when you return. In older versions, you may need to choose the destination again. Choosing a shift off the route can end guidance. To stop following the destination and keep your current shift, open **Missing** and tap **Stop following** on the first ticket.
 
 ### Where are the sound and haptics controls?
 
