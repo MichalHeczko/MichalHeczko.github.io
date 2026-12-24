@@ -10,7 +10,7 @@ title: BAGGAGE · Soukromí · Privacy
 
 ## Zásady ochrany osobních údajů
 
-*Poslední aktualizace 23. prosince 2026*
+*Poslední aktualizace 24. prosince 2026*
 
 **Celou hru včetně denních výzev a úspěchů můžeš hrát offline a bez účtu.** BAGGAGE neobsahuje reklamy, vlastní analytiku ani nástroje ke sledování hráčů.
 
@@ -54,7 +54,7 @@ Když mi napíšeš, dostanu tvou e-mailovou adresu, zprávu a případné pří
 
 ## Privacy policy
 
-*Last updated 23 December 2026*
+*Last updated 24 December 2026*
 
 **You can play the entire game, including daily challenges and achievements, offline without an account.** BAGGAGE has no ads, built-in analytics or tracking tools.
 
