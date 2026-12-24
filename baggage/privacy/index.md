@@ -1,3 +1,7 @@
+---
+layout: baggage
+title: BAGGAGE · Soukromí · Privacy
+---
 # BAGGAGE · Soukromí · Privacy
 
 [Česky](#cs) · [English](#en)

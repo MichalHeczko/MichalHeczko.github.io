@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#102e3d">
+  <title>{{ page.title | escape }}</title>
+  <style>
+    :root {
+      --ink: #102e3d;
+      --paper: #fffaf0;
+      --mango: #ffc552;
+      --mint: #a6ebd4;
+      --edge: clamp(1.15rem, 6vw, 4rem);
+      font: 100%/1.65 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--ink);
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; padding: clamp(.6rem, 4vw, 3rem) clamp(.5rem, 3vw, 2rem) 4rem }
+    main {
+      max-width: 47rem;
+      margin: auto;
+      background: var(--paper);
+      border-radius: 1.4rem;
+      box-shadow: 0 1.5rem 4rem #061b2766;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: ui-rounded, "Avenir Next", system-ui, sans-serif;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -.025em;
+      text-wrap: balance;
+    }
+    h1 {
+      position: relative;
+      padding: 1.3rem var(--edge) 1.3rem calc(var(--edge) + 3.4rem);
+      border-radius: 1.4rem 1.4rem 0 0;
+      background: var(--mango);
+      font-size: clamp(1.1rem, 3.5vw, 1.65rem);
+    }
+    /* Suitcase with a raised handle and two straps. */
+    h1::before, h1::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: var(--edge);
+      width: 2.2rem;
+      height: 1.6rem;
+      transform: translateY(-43%);
+      border-radius: .32rem;
+      background: linear-gradient(to right, var(--ink) 22%, transparent 22% 30%,
+        var(--ink) 30% 70%, transparent 70% 78%, var(--ink) 78%);
+    }
+    h1::after {
+      left: calc(var(--edge) + .6rem);
+      width: .66rem;
+      height: .32rem;
+      transform: translateY(-1.15rem);
+      border: .17rem solid var(--ink);
+      border-bottom: 0;
+      border-radius: .22rem .22rem 0 0;
+      background: none;
+    }
+    main > p {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      margin: 0;
+      padding: .7rem var(--edge);
+      background: var(--paper);
+      border-bottom: 2px dashed #b8c3bc;
+      font-weight: 750;
+    }
+    @media screen {
+      /* Keep the ticket title in view when returning to the first language. */
+      #cs { scroll-margin-top: 22rem }
+      section a { scroll-margin-top: 2rem }
+    }
+    @media screen and (min-height: 30rem) and (min-width: 19rem) {
+      /* Tuck the perforation under the language bar, leaving the heading clear. */
+      :root { scroll-padding-top: max(3rem, 44px + .45rem) }
+      main > p { position: sticky; top: 0; z-index: 1 }
+    }
+    main > p::after {
+      content: "";
+      margin-left: auto;
+      width: 5rem;
+      height: 1.7rem;
+      background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px,
+        currentColor 4px 5px, transparent 5px 8px, currentColor 8px 12px, transparent 12px 14px);
+    }
+    main > p a {
+      display: grid;
+      place-items: center;
+      min-height: 44px;
+      padding: .4rem clamp(.65rem, 2vw, 1.1rem);
+      border-radius: 2rem;
+      color: var(--ink);
+      text-decoration: none;
+      background: var(--mint);
+    }
+    main:has(#cs:target) a[href="#cs"], main:has(#en:target) a[href="#en"] {
+      color: var(--paper);
+      background: var(--ink);
+    }
+    section {
+      padding: clamp(1.75rem, 5vw, 3rem) var(--edge);
+      font-size: clamp(1rem, .95rem + .35vw, 1.125rem);
+    }
+    section > :last-child { margin-bottom: 0 }
+    h2 { font-size: clamp(1.7rem, 5.5vw, 2.45rem) }
+    h3 {
+      margin-top: 1.7em;
+      border-left: .25rem solid var(--mango);
+      padding-left: .6em;
+      font-size: 1.23em;
+    }
+    p { margin: .8em 0 0 }
+    em:only-child { color: #46616b; font-size: .94em }
+    strong { font-weight: 750 }
+    a { color: #00665d; text-underline-offset: .18em; text-decoration-thickness: .09em }
+    a:hover { text-decoration: underline; text-decoration-thickness: .16em }
+    a:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 3px var(--mango);
+    }
+    hr {
+      position: relative;
+      margin: 0;
+      border: 0;
+      border-top: 2px dashed #b8c3bc;
+    }
+    hr::before, hr::after {
+      content: "";
+      position: absolute;
+      top: calc(-.7rem - 1px);
+      width: .7rem;
+      height: 1.4rem;
+      background: var(--ink);
+    }
+    hr::before { left: 0; border-radius: 0 1rem 1rem 0 }
+    hr::after { right: 0; border-radius: 1rem 0 0 1rem }
+    @media (max-width: 25rem) {
+      main > p { flex-wrap: wrap; justify-content: center }
+      main > p::after { display: none }
+    }
+    @media print {
+      :root, main, h1 { background: white; color: black; box-shadow: none }
+      body, h1, section { padding: 0 }
+      main, section { max-width: none; font-size: 11pt; line-height: 1.4 }
+      h1 { margin-bottom: 1.5em }
+      h1::before, h1::after, main > p, hr { display: none }
+      section + hr + section { break-before: page }
+      h2, h3 { break-after: avoid; border: 0; padding: 0 }
+      p { widows: 3; orphans: 3 }
+      a { color: inherit }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>

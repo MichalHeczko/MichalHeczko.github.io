@@ -1,3 +1,7 @@
+---
+layout: baggage
+title: BAGGAGE · Podpora · Support
+---
 # BAGGAGE · Podpora · Support
 
 [Česky](#cs) · [English](#en)
